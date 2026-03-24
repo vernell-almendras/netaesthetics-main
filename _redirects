@@ -1,0 +1,18 @@
+# Cloudflare Pages _redirects file
+# Place this in the ROOT of your exported site folder.
+# Format: /old-path   /new-path   STATUS_CODE
+# Docs: https://developers.cloudflare.com/pages/configuration/redirects/
+
+# ── Webflow trailing-slash variants (add as needed) ───────────────────────
+# Webflow sometimes omits trailing slashes — handle both
+# /about        /about/       301
+
+# ── Example URL changes ───────────────────────────────────────────────────
+# /blog/*       /insights/:splat   301
+# /contact-us   /contact           301
+# /home         /                  301
+
+# ── Force HTTPS (Cloudflare handles this automatically, but just in case) ─
+# http://yourdomain.com/*   https://yourdomain.com/:splat   301
+
+# ── Add your site-specific redirects below ────────────────────────────────

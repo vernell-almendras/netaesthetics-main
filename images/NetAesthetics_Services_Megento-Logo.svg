@@ -1,0 +1,23 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #302c3f;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #83808c;
+      }
+    </style>
+  </defs>
+  <title>NetAesthetics_Services_Megento-Logo</title>
+  <rect class="cls-1" width="1000" height="1000"/>
+  <g>
+    <polyline class="cls-2" points="499 159 784 336 715 707 499 839 267 697 212 333"/>
+    <path class="cls-3" d="M537.16,362.26V750.17L499,773.49l-38.17-23.44V362.56L362,423.42V755.16L499,839,637.2,754.56V423.21l-100-60.95ZM499,158,210.84,332.6V664.37l74.84,44.1V376.66L499.07,246.9,712.66,376.47l.88.5-.09,331,74.1-43.6V332.6L499,158Z"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #302c3f;
+      }
+
+      .cls-2 {
+        fill: #83808c;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <title>NetAesthetics_Services_Vue-Logo</title>
+  <rect class="cls-1" width="1000" height="1000"/>
+  <g>
+    <path class="cls-2" d="M575.82,214,499.5,346.2,423.17,214H169L499.5,786.45,830,214Z"/>
+    <path class="cls-3" d="M575.82,214,499.5,346.2,423.17,214h-122L499.5,557.47,697.8,214Z"/>
+  </g>
+</svg>
